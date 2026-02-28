@@ -1,0 +1,19 @@
+{
+  "agent_name": "Content Extraction Agent",
+  "agent_id": "69a28839fc94455e7546be7a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "extracted_content": "string",
+    "document_type": "string",
+    "patient_name": "string",
+    "doctor_name": "string",
+    "visit_date": "string",
+    "diagnoses": "string",
+    "medications": "string",
+    "lab_values": "string",
+    "abnormal_flags": "string",
+    "summary": "string"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "agent_name": "Access Management Agent",
+  "agent_id": "69a2887cc36765d79726f156",
+  "description": "Manages family sharing permissions, healthcare provider access grants with document-level granularity, generates export/backup packages, and handles multi-level role-based access control",
+  "agent_type": "json",
+  "accessor": "json",
+  "auto_generated": true,
+  "has_module_outputs": true,
+  "response_schema": {
+    "action_performed": "string",
+    "permission_details": "string",
+    "affected_users": "string",
+    "access_summary": "string",
+    "export_status": "string",
+    "audit_entry": "string",
+    "confirmation_message": "string"
+  },
+  "example_response": {
+    "action_performed": "sample string",
+    "permission_details": "sample string",
+    "affected_users": "sample string",
+    "access_summary": "sample string",
+    "export_status": "sample string",
+    "audit_entry": "sample string",
+    "confirmation_message": "sample string"
+  },
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

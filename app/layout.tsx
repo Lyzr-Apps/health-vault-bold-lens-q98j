@@ -9,8 +9,8 @@ import { AgentInterceptorProvider } from '@/components/AgentInterceptorProvider'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'HealthVault - Intelligent Health Document Management',
+  description: 'AI-powered personal health document vault with smart organization, health insights, and family sharing',
   icons: {
     icon: '/lyzr.png',
   },

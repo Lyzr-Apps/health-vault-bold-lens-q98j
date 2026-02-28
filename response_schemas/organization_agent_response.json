@@ -1,0 +1,17 @@
+{
+  "agent_name": "Organization Agent",
+  "agent_id": "69a2883ae72641e0c6070afc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "folder_path": "string",
+    "file_name": "string",
+    "category": "string",
+    "specialty": "string",
+    "tags": "string",
+    "family_member": "string",
+    "related_documents": "string",
+    "organization_summary": "string"
+  }
+}

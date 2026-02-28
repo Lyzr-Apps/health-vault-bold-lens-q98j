@@ -1,0 +1,29 @@
+{
+  "agent_name": "Health Chat Agent",
+  "agent_id": "69a2887ca96eb35aa78a9ce6",
+  "description": "Conversational agent that queries the local vector store to answer health questions, retrieve specific documents, provide medication tracking, flag abnormal lab values, surface health timeline, and give personalized recommendations based on the user's complete health profile",
+  "agent_type": "json",
+  "accessor": "json",
+  "auto_generated": true,
+  "has_module_outputs": false,
+  "rag_id": "69a2885ef572c99c0ffbe5cf",
+  "rag_name": "healthvaultknowledgebasesy97",
+  "response_schema": {
+    "answer": "string",
+    "referenced_documents": "string",
+    "health_insights": "string",
+    "medication_info": "string",
+    "abnormal_flags": "string",
+    "recommendations": "string",
+    "follow_up_suggestions": "string"
+  },
+  "example_response": {
+    "answer": "sample string",
+    "referenced_documents": "sample string",
+    "health_insights": "sample string",
+    "medication_info": "sample string",
+    "abnormal_flags": "sample string",
+    "recommendations": "sample string",
+    "follow_up_suggestions": "sample string"
+  }
+}

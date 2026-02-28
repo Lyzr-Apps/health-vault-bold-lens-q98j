@@ -1,0 +1,16 @@
+{
+  "agent_name": "Storage Agent",
+  "agent_id": "69a2883a00b22915dd81e1a8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "storage_status": "string",
+    "drive_file_id": "string",
+    "drive_folder_path": "string",
+    "indexing_status": "string",
+    "file_url": "string",
+    "metadata_stored": "string",
+    "confirmation_message": "string"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "agent_name": "Document Processing Manager",
+  "agent_id": "69a28859d6fa89687c20afd1",
+  "description": "Coordinates the end-to-end document ingestion pipeline: receives uploaded files, orchestrates content extraction, intelligent folder organization, and storage across Google Drive and vector store",
+  "agent_type": "json",
+  "accessor": "json",
+  "auto_generated": true,
+  "has_module_outputs": false,
+  "response_schema": {
+    "processing_status": "string",
+    "extracted_summary": "string",
+    "document_type": "string",
+    "category": "string",
+    "folder_path": "string",
+    "file_name": "string",
+    "abnormal_flags": "string",
+    "medications_found": "string",
+    "related_documents": "string",
+    "completion_message": "string"
+  },
+  "example_response": {
+    "processing_status": "sample string",
+    "extracted_summary": "sample string",
+    "document_type": "sample string",
+    "category": "sample string",
+    "folder_path": "sample string",
+    "file_name": "sample string",
+    "abnormal_flags": "sample string",
+    "medications_found": "sample string",
+    "related_documents": "sample string",
+    "completion_message": "sample string"
+  }
+}
